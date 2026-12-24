@@ -1,5 +1,3 @@
-<img src="./docs/apresentacao/capa.svg" width="100%" alt="System Teacher · Aprendizagem personalizada com IA"/>
-
 # Personalized Learning — Plataforma de Aprendizagem Personalizada com IA
 
 **🔗 Demo ao vivo**: [system-teacher-6f7c.onrender.com](https://system-teacher-6f7c.onrender.com/)
